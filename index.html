@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn tập Cơ sở dữ liệu</title>
+<style>
+body{margin:0;background:#fff;color:#000;font:12pt/1.5 Arial,sans-serif}
+main{max-width:21cm;margin:auto;padding:2cm}
+@media(max-width:600px){main{padding:1rem}}
+h1{font-size:16pt;text-align:center}
+h2,h3{font-size:12pt;margin-top:18pt}
+h3{font-weight:normal}
+pre{white-space:pre-wrap;margin-left:1cm}
+pre,code{font-family:Arial,sans-serif}
+dt{font-weight:bold;margin-top:6pt}
+</style>
+</head>
+<body>
+<main>
+<h1>Ôn tập Cơ sở dữ liệu</h1>
+<section id="cau1"><h2>Câu 1. Hệ quản trị cơ sở dữ liệu (DBMS) là gì? Hãy nêu 3 thành phần cơ bản cấu thành nên một Hệ cơ sở dữ liệu hoàn chỉnh.</h2><ul><li><strong>Khái niệm:</strong> Hệ quản trị cơ sở dữ liệu (DBMS) là phần mềm cung cấp môi trường tạo lập, lưu trữ, cập nhật và truy xuất dữ liệu trong cơ sở dữ liệu.</li><li><strong>3 thành phần của Hệ CSDL:</strong> (1) Cơ sở dữ liệu (CSDL); (2) Hệ quản trị cơ sở dữ liệu (DBMS); (3) Các phần mềm ứng dụng CSDL (đóng vai trò giao tiếp giữa người dùng và CSDL thông qua DBMS).</li></ul></section>
+<section id="cau2"><h2>Câu 2. Trình bày các chức năng cốt lõi của một Hệ quản trị cơ sở dữ liệu trong việc quản lý và lưu trữ dữ liệu.</h2><p>Các chức năng cốt lõi của Hệ quản trị cơ sở dữ liệu gồm:</p><ul><li><strong>Cung cấp môi trường tạo lập CSDL:</strong> Khai báo cấu trúc các bảng dữ liệu và mối liên kết giữa các bảng.</li><li><strong>Cung cấp môi trường cập nhật và truy xuất dữ liệu:</strong> Thực hiện thêm, sửa, xóa dữ liệu và tìm kiếm, khai thác thông tin.</li><li><strong>Cung cấp công cụ bảo mật, an toàn dữ liệu:</strong> Phân quyền truy cập người dùng, sao lưu và phục hồi dữ liệu khi xảy ra sự cố.</li></ul></section>
+<section id="cau3"><h2>Câu 3. Hãy nêu 3 nhóm người dùng chính tương tác với một Hệ cơ sở dữ liệu và cho biết vai trò ngắn gọn của từng nhóm.</h2><p>Các nhóm người dùng chính tương tác với Hệ CSDL gồm:</p><ul><li><strong>Người quản trị CSDL (DBA):</strong> Thiết kế, cấp phát quyền truy cập, bảo mật và bảo trì hệ thống CSDL.</li><li><strong>Lập trình viên ứng dụng:</strong> Xây dựng các phần mềm ứng dụng để tương tác với CSDL thông qua DBMS.</li><li><strong>Người dùng cuối:</strong> Sử dụng các phần mềm ứng dụng để khai thác thông tin từ CSDL phục vụ nhu cầu thực tế.</li></ul></section>
+<section id="cau4"><h2>Câu 4. Phân biệt sự khác nhau cơ bản về vị trí lưu trữ và vận hành dữ liệu giữa Hệ cơ sở dữ liệu tập trung và Hệ cơ sở dữ liệu phân tán.</h2><p>Phân biệt vị trí lưu trữ và vận hành của Hệ CSDL tập trung và Hệ CSDL phân tán:</p><ul><li><strong>Hệ CSDL tập trung:</strong> Toàn bộ CSDL và Hệ quản trị CSDL được lưu trữ và vận hành tập trung trên một máy tính hoặc một cụm máy chủ duy nhất.</li><li><strong>Hệ CSDL phân tán:</strong> Dữ liệu được phân tán và lưu trữ trên nhiều máy tính khác nhau kết nối thông qua mạng máy tính, cho phép xử lý cục bộ và chia sẻ dữ liệu linh hoạt.</li></ul></section>
+<section id="cau5"><h2>Câu 5. Tại sao trong cơ sở dữ liệu quan hệ, dữ liệu lại được tổ chức thành nhiều bảng liên kết với nhau thay vì lưu trữ tất cả thông tin vào một bảng duy nhất?</h2><p>Lưu trữ dữ liệu trong nhiều bảng liên kết giúp loại bỏ sự dư thừa và trùng lặp thông tin không cần thiết. Cách tổ chức này tiết kiệm dung lượng bộ nhớ và đảm bảo tính nhất quán của dữ liệu khi cập nhật hay chỉnh sửa. Ngoài ra, việc chia nhỏ thành các bảng liên kết thông qua khóa chính và khóa ngoài giúp việc truy xuất, quản lý và mở rộng cơ sở dữ liệu trở nên linh hoạt và an toàn hơn.</p></section>
+<section id="cau6"><h2>Câu 6. Trình bày vai trò của Khóa chính (Primary Key) và Khóa ngoài (Foreign Key) trong việc liên kết và đảm bảo tính toàn vẹn dữ liệu giữa các bảng.</h2><p>Khóa chính đóng vai trò xác định duy nhất mỗi bản ghi trong bảng, đảm bảo không có hai bản ghi trùng lặp và không chứa giá trị rỗng. Khóa ngoài đóng vai trò kết nối các bảng bằng cách tham chiếu đến khóa chính của bảng khác, tạo nên mối quan hệ giữa các dữ liệu. Nhờ đó, hệ QTCSDL kiểm soát và duy trì được ràng buộc toàn vẹn tham chiếu, ngăn chặn việc nhập dữ liệu không hợp lệ hoặc xóa nhầm dữ liệu đang liên kết.</p></section>
+<section id="cau7"><h2>Câu 7. Phân tích lý do tại sao khóa chính của một bảng trong cơ sở dữ liệu quan hệ tuyệt đối KHÔNG được chứa giá trị rỗng (NULL) và KHÔNG được trùng lặp.</h2><p>Khóa chính mang tính chất định danh duy nhất cho từng đối tượng hay bản ghi trong bảng dữ liệu. Nếu khóa chính bị trùng lặp, hệ thống sẽ không thể phân biệt hay truy xuất chính xác từng bản ghi cụ thể. Nếu khóa chính mang giá trị rỗng (NULL), bản ghi đó sẽ mất đi dấu hiệu định danh, làm vi phạm nguyên tắc toàn vẹn thực thể và khiến việc liên kết với các bảng khác qua khóa ngoài bị thất bại.</p></section>
+<section id="cau8"><h2>Câu 8. Giải thích mục đích của việc khai báo chính xác kiểu dữ liệu (như chuỗi ký tự, số nguyên, ngày tháng) cho từng trường trong các bảng của cơ sở dữ liệu quan hệ.</h2><p>Việc khai báo chính xác kiểu dữ liệu cho từng trường giúp hệ QTCSDL tự động kiểm tra và ngăn chặn các dữ liệu đầu vào không hợp lệ. Điều này bảo đảm tính toàn vẹn và độ chính xác của thông tin lưu trữ trong cơ sở dữ liệu. Đồng thời, xác định đúng kiểu dữ liệu còn giúp tối ưu hóa dung lượng bộ nhớ đĩa cứng và hỗ trợ hệ thống thực thi các phép toán, truy vấn dữ liệu một cách nhanh chóng, hiệu quả.</p></section>
+<section id="cau9"><h2>Câu 9. Cho Cơ sở dữ liệu quanly_hocsinh (Quản lý hồ sơ học sinh) với cấu trúc các trường thông tin như sau:</h2><dl><dt>Mahocsinh CHAR(5)</dt><dd>Khóa chính (PRIMARY KEY) – Mã định danh duy nhất của học sinh.</dd><dt>Hoten VARCHAR(50)</dt><dd>Họ và tên học sinh.</dd><dt>Lop VARCHAR(10)</dt><dd>Lớp học của học sinh.</dd><dt>DiemTB FLOAT</dt><dd>Điểm trung bình học tập (từ 0.0 đến 10.0).</dd><dt>Gioitinh VARCHAR(5)</dt><dd>Giới tính (&#x27;Nam&#x27; hoặc &#x27;Nữ&#x27;).</dd></dl><p>Em hãy viết câu lệnh SQL hoàn chỉnh để thực hiện yêu cầu quản lý dữ liệu dưới đây:</p><h3>a) Viết câu lệnh SQL thêm một học sinh mới vào bảng hocsinh với các thông tin: Mã học sinh &#x27;HS010&#x27;, Họ tên &#x27;Nguyễn Văn An&#x27;, Lớp &#x27;11A1&#x27;, Điểm trung bình 8.5, Giới tính &#x27;Nam&#x27;.</h3><pre><code>INSERT INTO hocsinh (Mahocsinh, Hoten, Lop, DiemTB, Gioitinh)
+VALUES ('HS010', 'Nguyễn Văn An', '11A1', 8.5, 'Nam');</code></pre><h3>b) Viết câu lệnh SQL thêm học sinh mới vào bảng hocsinh gồm: mã &#x27;HS011&#x27;, họ tên &#x27;Trần Thị Bích&#x27;, lớp &#x27;11A2&#x27;, điểm trung bình 9.0, giới tính &#x27;Nữ&#x27;;</h3><pre><code>INSERT INTO hocsinh (Mahocsinh, Hoten, Lop, DiemTB, Gioitinh)
+VALUES ('HS011', 'Trần Thị Bích', '11A2', 9.0, 'Nữ');</code></pre><h3>c) Viết câu lệnh SQL cập nhật lại điểm trung bình thành 8.8 cho học sinh có mã Mahocsinh = &#x27;HS005&#x27; trong bảng hocsinh.</h3><pre><code>UPDATE hocsinh
+SET DiemTB = 8.8
+WHERE Mahocsinh = 'HS005';</code></pre><h3>d) Viết câu lệnh SQL cộng thêm 0.5 điểm trung bình (DiemTB = DiemTB + 0.5) cho tất cả các học sinh thuộc lớp &#x27;11A1&#x27; trong bảng hocsinh.</h3><pre><code>UPDATE hocsinh
+SET DiemTB = DiemTB + 0.5
+WHERE Lop = '11A1';</code></pre><h3>e) Viết câu lệnh SQL xóa hoàn toàn dòng dữ liệu của học sinh có mã Mahocsinh = &#x27;HS009&#x27; khỏi bảng hocsinh.</h3><pre><code>DELETE FROM hocsinh
+WHERE Mahocsinh = 'HS009';</code></pre><h3>f) Viết câu lệnh SQL xóa tất cả các học sinh có điểm trung bình chưa đạt (DiemTB &lt; 5.0) khỏi bảng hocsinh.</h3><pre><code>DELETE FROM hocsinh
+WHERE DiemTB &lt; 5.0;</code></pre><h3>g) Viết câu lệnh SQL lấy ra mã học sinh (Mahocsinh), họ tên (Hoten) và điểm trung bình (DiemTB) của tất cả học sinh lớp &#x27;11A1&#x27;, sắp xếp kết quả giảm dần theo điểm trung bình (ORDER BY DiemTB DESC).</h3><pre><code>SELECT Mahocsinh, Hoten, DiemTB
+FROM hocsinh
+WHERE Lop = '11A1'
+ORDER BY DiemTB DESC;</code></pre><h3>h) Viết câu lệnh SQL lấy ra họ tên (Hoten), lớp (Lop) và điểm trung bình (DiemTB) của các học sinh nữ (Gioitinh = &#x27;Nữ&#x27;) có điểm trung bình đạt từ 8.0 trở lên (DiemTB &gt;= 8.0).</h3><pre><code>SELECT Hoten, Lop, DiemTB
+FROM hocsinh
+WHERE Gioitinh = 'Nữ' AND DiemTB &gt;= 8.0;</code></pre></section>
+
+</main>
+</body>
+</html>
